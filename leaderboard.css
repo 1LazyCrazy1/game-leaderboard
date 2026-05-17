@@ -1,0 +1,319 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0f0f1e 0%, #1a1a2e 100%);
+  color: #e0e0e0;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.leaderboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 50px;
+  padding: 40px 20px;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  background: linear-gradient(135deg, #00d4ff 0%, #7c3aed 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #888;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.tagline {
+  font-size: 14px;
+  color: #666;
+  font-style: italic;
+}
+
+.rankings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.team-card {
+  background: rgba(20, 20, 35, 0.8);
+  border-radius: 12px;
+  padding: 0;
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.team-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.15);
+  background: rgba(20, 20, 35, 0.95);
+}
+
+.team-card.rank-1 {
+  grid-column: 1 / -1;
+  border-top: 6px solid;
+}
+
+.card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px;
+  position: relative;
+  min-height: 120px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%);
+  z-index: 1;
+}
+
+.rank-badge {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  z-index: 2;
+}
+
+.leader-badge-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.team-header-info {
+  flex: 1;
+  min-width: 150px;
+  z-index: 3;
+}
+
+.team-name {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+.team-type {
+  font-size: 13px;
+  color: #999;
+  font-style: italic;
+}
+
+.points-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-weight: 700;
+  z-index: 3;
+}
+
+.points-big {
+  font-size: 40px;
+  letter-spacing: 1px;
+}
+
+.points-label {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.6);
+  letter-spacing: 1px;
+}
+
+
+.points-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-weight: 700;
+}
+
+.points-big {
+  font-size: 32px;
+  letter-spacing: 1px;
+}
+
+.points-label {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.6);
+  letter-spacing: 1px;
+}
+
+.leader-section,
+.last-game {
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.leader-label,
+.last-game-label {
+  color: #999;
+  font-weight: 500;
+}
+
+.leader-name,
+.last-game-score {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.members-toggle {
+  width: 100%;
+  padding: 12px 20px;
+  background: none;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+  transition: background 0.2s;
+  letter-spacing: 0.3px;
+}
+
+.members-toggle:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.toggle-text {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.members-list {
+  padding: 12px 20px;
+  background: rgba(0, 0, 0, 0.2);
+  max-height: 400px;
+  overflow-y: auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.member-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+  font-size: 12px;
+  color: #ddd;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+.member-item:last-child {
+  border-bottom: none;
+}
+
+.member-num {
+  color: #666;
+  font-weight: 600;
+  min-width: 20px;
+  text-align: center;
+}
+
+.member-name {
+  flex: 1;
+  word-break: break-word;
+}
+
+.info-box {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 40px;
+}
+
+.info-box h3 {
+  font-size: 16px;
+  margin-bottom: 16px;
+  color: #00d4ff;
+}
+
+.code-block {
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(0, 212, 255, 0.1);
+  border-radius: 8px;
+  padding: 16px;
+  font-size: 12px;
+  font-family: 'Courier New', monospace;
+  color: #00d4ff;
+  overflow-x: auto;
+  line-height: 1.6;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 32px;
+  }
+
+  .rankings-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .team-card.rank-1 {
+    grid-column: 1;
+  }
+
+  .card-top {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .team-header-info {
+    order: 1;
+  }
+
+  .points-display {
+    order: 3;
+  }
+}

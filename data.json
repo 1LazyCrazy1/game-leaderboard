@@ -1,0 +1,72 @@
+{
+  "season": 1,
+  "lastUpdate": "2026-05-16",
+  "games": [
+    {
+      "id": "game_week1",
+      "week": 1,
+      "type": "Cards Against Humanity",
+      "date": "2026-05-01",
+      "participants": [
+        { "teamId": "red", "playerName": "Richard", "points": 0 },
+        { "teamId": "turquoise", "playerName": "Crystal Mess", "points": 0 },
+        { "teamId": "yellowgreen", "playerName": "Von", "points": 0 },
+        { "teamId": "purple", "playerName": "Rockstar", "points": 0 }
+      ]
+    }
+  ],
+  "teams": [
+    {
+      "id": "red",
+      "name": "PREBENTARY OF THE FINAL SIP",
+      "shortName": "Prebentary",
+      "color": "#C41E3A",
+      "lightColor": "#E8495C",
+      "leader": "Richard",
+      "prophet": "Kool Aid Man",
+      "type": "Loyalty-Oriented",
+      "members": [
+        "Richard 741571057168679003", "Phoenix 1100176783984312440", "Southpawskeet 622938771674890240", "Brad 1290468112470376489", "Domain 893019741151719447", "Lillylove 982140658309562378", "Wolff 610285149589864458", "Mitchall2gether 1441511166798200963", "Marak 523319660112773122", "Ribbit 1146198896754823311", "Southern Fried Georgia 604797624364564481", "Sumikas 402324873323479064", "TDollars 1268040143890153475", "Upandupaway 1268040143890153475", "Xhost 253756980362084353", "YAH 1352435609389760593"
+      ]
+    },
+    {
+      "id": "turquoise",
+      "name": "ARCHDEACON OF THE CRAZY VOICE",
+      "shortName": "Archdeacon",
+      "color": "#0D7377",
+      "lightColor": "#14A085",
+      "leader": "Crystal Mess",
+      "prophet": "Prophet Sean Paul",
+      "type": "Solidarity-Oriented",
+      "members": [
+        "Crystal Mess", "Daphne", "Funk", "Gwendala", "Intergalactic unicorn", "Jet", "JetzieBee", "Lime", "Cap Cashew", "Royal", "Sheeshgreen", "MRCORRUPTMYBALLS", "Pretty little rayn", "Swigggy", "TSnitra"
+      ]
+    },
+    {
+      "id": "yellowgreen",
+      "name": "WARDEN OF THE ETERNAL STEWARDSHIP",
+      "shortName": "Warden",
+      "color": "#9FB233",
+      "lightColor": "#B8D84F",
+      "leader": "Von",
+      "prophet": "Prophet Jim Jones",
+      "type": "Action-Oriented",
+      "members": [
+        "Von", "Toki", "Ash", "Skittlez", "Snarfle", "Movado", "Solow", "Max", "Girthwuem$lim", "Grann",  "Hollywood", "Notyep", "Pete", "Parabomb", "Spaceflunkyog", "Lacie", "Burkowski", "Tuna", "Urethra", "Angel", "Annoying", "Sara"
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "CANON OF THE SACRED CONTEMPLATION",
+      "shortName": "Canon",
+      "color": "#6B2D5C",
+      "lightColor": "#9D3E7E",
+      "leader": "Rockstar",
+      "prophet": "Prophet Shadow Purple PPL",
+      "type": "Thinker-Oriented",
+      "members": [
+        "Rockstar", "Crystalcloudz", "Cuntcake", "Terra", "Footlong", "Oso", "Joepawl", "Kurt", "Mindfuck3ry", "Rey", "Notyourbabydaddy", "Shakedawg", "Starbud", "Tyler", "Vash", "Velvet MF Jones", "Pax"
+      ]
+    }
+  ]
+}
